@@ -11,7 +11,7 @@ new feed item (Market Shock) and the whole desk re-runs live, showing exactly wh
 
 ## Live demo
 
-- App: (Vercel URL — added after deploy)
+- App: https://promptwaves-signaldesk.vercel.app
 - Repo: https://github.com/umarshareef0165-netizen/promptwaves-signaldesk
 - Stack: Next.js 15 + React 19 + Node (App Router, Tailwind 4). Deterministic engine first;
   Gemini (`gemini-3.8-flash`) is optional per agent and never required. **No API key is committed
